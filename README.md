@@ -1,16 +1,15 @@
-## Hi there 👋
+# 🕯️ In Memory of Larry Finger (1940–2024)
 
-<!--
-**kolki1973/kolki1973** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Your work on Linux wireless drivers inspired me to understand, modify and adapt the code for my own hardware.
 
-Here are some ideas to get you started:
+We never met, but your contributions helped me experience the incredible satisfaction of getting my wireless adapter working under Gentoo Linux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I never had the opportunity to thank you personally.
+
+**Thank you, Larry, for sharing your knowledge, your code and your passion with the Linux community.**
+
+Rest in peace.
+
+Michael (Kolki)
+
+[My original tribute and archived driver project](https://github.com/kolki1973/rtl88x2bu/blob/master/IN-MEMORIAM.md)
